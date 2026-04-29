@@ -6,16 +6,16 @@
 
 Pipeline visualisation on the LERF-OVS *figurines* scene (left to right): the input RGB stream, per-frame SAM masks, and the streaming class-agnostic instance ontology rendered by DIGS.
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center"><b>Input RGB</b></td>
-    <td align="center"><b>SAM masks (per-frame)</b></td>
-    <td align="center"><b>Semantic ontology (ours)</b></td>
+    <th width="33%" align="center">Input RGB</th>
+    <th width="33%" align="center">SAM masks (per-frame)</th>
+    <th width="33%" align="center">Semantic ontology (ours)</th>
   </tr>
   <tr>
-    <td><img src="docs/assets/rgb.gif" width="280"/></td>
-    <td><img src="docs/assets/sam.gif" width="280"/></td>
-    <td><img src="docs/assets/sem.gif" width="280"/></td>
+    <td><img src="docs/assets/rgb.gif" width="100%"/></td>
+    <td><img src="docs/assets/sam.gif" width="100%"/></td>
+    <td><img src="docs/assets/sem.gif" width="100%"/></td>
   </tr>
 </table>
 
