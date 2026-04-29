@@ -4,11 +4,11 @@
 
 ## Demo
 
-Pipeline visualisation on the LERF-OVS *figurines* scene (left to right): the input RGB stream, per-frame SAM masks, and the streaming class-agnostic instance ontology rendered by DIGS.
+Pipeline visualisation on the LERF-OVS *figurines* scene (left to right): the 3DGS-rendered RGB along the training trajectory, the cached per-frame SAM masks that drive mapping, and the streaming class-agnostic instance ontology rendered by DIGS.
 
 <table width="100%">
   <tr>
-    <th width="33%" align="center">Input RGB</th>
+    <th width="33%" align="center">Rendered RGB</th>
     <th width="33%" align="center">SAM masks (per-frame)</th>
     <th width="33%" align="center">Semantic ontology (ours)</th>
   </tr>
