@@ -1,0 +1,14 @@
+# PyTorch 2.1.2 with CUDA 12.1 (install it first from the PyTorch index, see README)
+torch==2.1.2
+torchvision==0.16.2
+# torch 2.1 builds CUDA extensions with pkg_resources.packaging (removed in setuptools 70)
+setuptools==69.5.1
+numpy==1.26.4
+scipy==1.13.0
+opencv-python==4.9.0.80
+pillow
+tqdm
+plyfile==1.0.3
+imageio==2.34.1
+open_clip_torch==3.3.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf

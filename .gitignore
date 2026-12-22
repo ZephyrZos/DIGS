@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compiled extensions
+*.so
+*.o
+*.a
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Ninja build system
+.ninja_log
+.ninja_deps
+build.ninja
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Data, checkpoints and outputs
+data
+ckpts
+output
+results
